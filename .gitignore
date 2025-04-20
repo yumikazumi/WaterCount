@@ -1,0 +1,66 @@
+AGENTS.md
+# Byte-compiled / optimized / DLL files
+*.py[cod]
+__pycache__/
+*$py.class
+
+# Distribution / packaging
+dist/
+downloads/
+.Python
+lib64/
+parts/
+develop-eggs/
+build/
+eggs/
+MANIFEST
+var/
+.eggs/
+share/python-wheels/
+wheels/
+*.egg
+*.egg-info/
+.installed.cfg
+lib/
+sdist/
+
+# Installer logs
+pip-delete-this-directory.txt
+pip-log.txt
+
+# Unit test / coverage reports
+coverage.xml
+*.py,cover
+htmlcov/
+.nox/
+.coverage.*
+.pytest_cache/
+.tox/
+.hypothesis/
+*.cover
+.coverage
+.cache
+nosetests.xml
+
+# Jupyter Notebook
+-.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Environments
+ENV/
+env/
+env.bak/
+.env
+venv/
+.venv
+venv.bak/
+
+# macOS
+-.DS_Store
+
+# Editor directories and files
+*.swp
+.idea/
+.vscode/

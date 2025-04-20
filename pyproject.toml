@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "watercount"
+version = "0.1.0"
+description = "CLI to track daily water intake"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "yumikazumi" }]
+dependencies = []
+
+[project.scripts]
+watercount = "watercount.cli:main"
+
