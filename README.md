@@ -27,3 +27,6 @@ watercount stats          # basic weekly stats
 
 Data is stored under `~/.local/share/watercount/log.json` by default.
 
+### Tips
+- If you prefer cups by default, you can create a shell alias: `alias wcup='watercount add --cups'`.
+- For a rough daily goal, 2000–2500 ml is common, but pick what fits you.
