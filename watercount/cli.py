@@ -18,6 +18,7 @@ def _parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     sub.add_parser("today", help="Show today total")
     sub.add_parser("log", help="List recent entries")
     sub.add_parser("stats", help="Weekly totals")
+    cfg = sub.add_parser("path", help="Show data file location")
 
     return p.parse_args(argv)
 
@@ -37,6 +38,9 @@ def main(argv: Optional[list[str]] = None) -> int:
     if ns.cmd == "today":
         print(today_total(entries))
         return 0
+    if ns.cmd == "path":
+        print(storage.DEFAULT_FILE)
+        return 0
     if ns.cmd == "log":
         for e in recent(entries):
             print(f"{e.ts} {e.ml} ml")
@@ -51,4 +55,3 @@ def main(argv: Optional[list[str]] = None) -> int:
 
 if __name__ == "__main__":  # pragma: no cover
     raise SystemExit(main())
-
